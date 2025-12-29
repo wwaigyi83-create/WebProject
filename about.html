@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+
+  <body class="bg-[#f5f5f5]">
+    <header class="sticky top-0 py-5 mb-5 bg-primary1">
+      <nav class="flex items-center justify-between custom-container">
+        <a href="./index.html">
+          <img src="./image/logo.png" alt="" />
+        </a>
+        <ul class="flex gap-7 items-center max-md:hidden text-white">
+          <li
+            class="hover:scale-105 hover:text-primary transition-all duration-200"
+          >
+            <a href="./index.html">Home</a>
+          </li>
+
+          <li
+            class="hover:scale-105 hover:text-primary transition-all duration-200"
+          >
+            <a href="./works.html">Works</a>
+          </li>
+
+          <li
+            class="text-primary font-bold hover:scale-105 hover:text-primary transition-all duration-200"
+          >
+            <a href="./about.html">About</a>
+          </li>
+
+          <li
+            class="hover:scale-105 hover:text-primary transition-all duration-200"
+          >
+            <a href="./contact.html">Contact</a>
+          </li>
+        </ul>
+        <!--Mobile View-->
+        <input hidden type="checkbox" id="checkbox" class="peer" />
+        <label
+          for="checkbox"
+          class="hidden cursor-pointer max-md:flex border rounded-full border-primary1 size-9 justify-center items-center"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="lucide lucide-menu-icon lucide-menu"
+          >
+            <path d="M4 5h16" />
+            <path d="M4 12h16" />
+            <path d="M4 19h16" />
+          </svg>
+        </label>
+        <!--mobile side bar-->
+        <div
+          class="bg-[#9C7907] cursor-pointer max-md:block hidden fixed left-0 inset-y-0 w-64 transform -translate-x-full peer-checked:translate-x-0 translate-all duration-300 shadow-lg z-50 p-7"
+        >
+          <nav class="mb-8 items-center">
+            <a href="./index.html">
+              <img src="./image/logo.png" alt="" />
+            </a>
+          </nav>
+          <ul class="gap-7 items-center text-white">
+            <li
+              class="hover:scale-105 hover:text-primary transition-all duration-200"
+            >
+              <a href="./index.html">Home</a>
+            </li>
+
+            <li
+              class="hover:scale-105 hover:text-primary transition-all duration-200"
+            >
+              <a href="./works.html">Works</a>
+            </li>
+
+            <li
+              class="text-primary font-bold hover:scale-105 hover:text-primary transition-all duration-200"
+            >
+              <a href="./about.html">About</a>
+            </li>
+
+            <li
+              class="hover:scale-105 hover:text-primary transition-all duration-200"
+            >
+              <a href="./contact.html">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="mb-20">
+        <div class="custom-container">
+          <div
+            class="flex-col max-lg:flex-col justify-between items-center max-lg:items-start max-lg:gap-5 mb-10"
+          >
+            <div class="flex items-center gap-3">
+              <div class="border-b w-5 h-[3px] bg-neutral-700"></div>
+              <p class="font-medium text-2xl max-md:text-base text-neutral-800">
+                Who I am!
+              </p>
+            </div>
+            <div class="max-w-[644px]">
+              <h1
+                class="font-bold text-3xl max-md:text-xl text-neutral-800 mb-5"
+              >
+                Designing Thoughtful, Functional Products
+              </h1>
+              <p
+                class="text-neutral-500 text-justify text-xl max-md:text-lg mb-5"
+              >
+                I’m a product designer based in Bangkok, blending creativity and
+                problem-solving to create products that people love to use.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="w-full mb-10">
+          <img src="./image/logo1.png" alt="" />
+        </div>
+        <div class="custom-container grid grid-cols-3 gap-5 mb-20">
+          <div class="p-8 border border-neutral-300 rounded-2xl">
+            <p class="flex items-center mb-5 gap-2 font-medium text-2xl">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-smile-icon lucide-smile"
+              >
+                <circle cx="12" cy="12" r="10" />
+                <path d="M8 14s1.5 2 4 2 4-2 4-2" />
+                <line x1="9" x2="9.01" y1="9" y2="9" />
+                <line x1="15" x2="15.01" y1="9" y2="9" /></svg
+              >124
+            </p>
+            <p class="font-medium text-lg">Happy Clients</p>
+          </div>
+          <div class="p-8 border border-neutral-300 rounded-2xl">
+            <p class="flex items-center mb-5 gap-2 font-medium text-2xl">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-check-icon lucide-check"
+              >
+                <path d="M20 6 9 17l-5-5" /></svg
+              >24
+            </p>
+            <p class="font-medium text-lg">Completed Projects</p>
+          </div>
+          <div class="p-8 border border-neutral-300 rounded-2xl">
+            <p class="flex items-center mb-5 gap-2 font-medium text-2xl">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-wallet-icon lucide-wallet"
+              >
+                <path
+                  d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"
+                />
+                <path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4" /></svg
+              >188
+            </p>
+            <p class="font-medium text-lg">Funds Raised</p>
+          </div>
+        </div>
+      </section>
+      <section class="custom-container">
+        <div
+          class="flex max-lg:flex-col justify-between items-center max-lg:items-start max-lg:gap-5 mb-10"
+        >
+          <div class="flex items-center gap-3">
+            <div class="border-b w-5 h-[3px] bg-neutral-700"></div>
+            <p class="font-medium text-2xl max-md:text-base text-neutral-800">
+              Contact Me!
+            </p>
+          </div>
+          <div class="max-w-[644px]">
+            <h1 class="text-neutral-700 text-2xl max-md:text-lg mb-5">
+              Send Message
+            </h1>
+            <form action="">
+              <input class="input mb-5" type="text" placeholder="Name:" />
+              <input class="input mb-5" type="text" placeholder="Email:" />
+              <textarea
+                class="input mb-5"
+                rows="8"
+                placeholder="Message"
+              ></textarea>
+              <button
+                class="btn-primary flex justify-center w-full rounded-2xl"
+              >
+                Send
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-send-horizontal-icon lucide-send-horizontal"
+                >
+                  <path
+                    d="M3.714 3.048a.498.498 0 0 0-.683.627l2.843 7.627a2 2 0 0 1 0 1.396l-2.842 7.627a.498.498 0 0 0 .682.627l18-8.5a.5.5 0 0 0 0-.904z"
+                  />
+                  <path d="M6 12h16" />
+                </svg>
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="bg-primary1 mt-20">
+      <div class="custom-container py-20">
+        <div class="flex justify-between items-start mb-5">
+          <div class="">
+            <a href="./index.html">
+              <img class="w-18 h-18 mb-5" src="./image/logo.png" alt="" />
+            </a>
+            <div>
+              <ul class="text-white">
+                <li class="font-bold">Contact</li>
+                <li
+                  class="hover:scale-105 hover:text-primary transition-all duration-200"
+                >
+                  <a href="#">wailliam@gmail.com</a>
+                </li>
+                <li
+                  class="hover:scale-105 hover:text-primary transition-all duration-200"
+                >
+                  <a href="#">+959686964598</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="flex justify-between gap-20 text-white">
+            <div class="flex flex-col gap3">
+              <p>Contact</p>
+              <p>Home</p>
+              <p>Works</p>
+              <p>About</p>
+              <p>Contact</p>
+            </div>
+            <div class="flex flex-col gap3">
+              <p>Contact</p>
+              <p>Home</p>
+              <p>Works</p>
+              <p>About</p>
+              <p>Contact</p>
+            </div>
+          </div>
+        </div>
+
+        <p class="text-white text-center cursor-pointer">
+          © 2024 Wai Hlyan. All rights reserved.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
